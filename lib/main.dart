@@ -38,12 +38,15 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       body: Center(
         child: Column(
+          spacing: 12.5,
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
-            const Text('Vitor Eduardo dos Santos de Oliveira', style: TextStyle(fontSize: 21.5)),
-            const Text('3 Info 11', style: TextStyle(fontSize: 19)),
-            const Text('10/03/2026', style: TextStyle(fontSize: 13.5)),
-          ],
+            CircleAvatar(backgroundColor: Colors.blueAccent, radius: 70, child: Icon(Icons.person, size: 80)),
+            Text('Vitor E. Santos', style: TextStyle(fontSize: 20)),
+            Text('Joinville - Santa Catarina', style: TextStyle(fontSize: 17.5)),
+            Text('16 Anos', style: TextStyle(fontSize: 17.5)),
+            ElevatedButton(onPressed: () {}, child: Text('Seguir'), style: ElevatedButton.styleFrom(fixedSize: const Size(150, 40)))
+          ]
         ),
       ),
     );
